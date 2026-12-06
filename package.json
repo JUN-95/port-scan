@@ -1,0 +1,10 @@
+{
+  "name": "port-scan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "本机端口/进程占用扫描器（list 只读 + 确认后非强制终止）",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/portx.js && node --check src/netstat.js && node --check src/process.js && node --check src/filter.js && node --check src/kill.js && node --check src/cli.js"
+  }
+}
